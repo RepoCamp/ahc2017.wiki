@@ -10,7 +10,7 @@
 
 /day1/s1-complete
 
-  * new properties for genre and composer
+  * new properties for genre, composer, and composition date.
 
 ## Step 2: Add new properties to display and remove unused ones
 
