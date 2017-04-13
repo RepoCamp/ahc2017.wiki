@@ -31,3 +31,13 @@
 /day1/s3-complete
 
   * custom form and spec test
+
+## Step 4: Update search results page
+
+/day1/s4-test
+
+  * feature test for search page
+
+/day1/s4-complete
+
+  * updates to CatalogController
