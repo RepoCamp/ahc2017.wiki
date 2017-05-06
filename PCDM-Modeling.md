@@ -11,9 +11,11 @@ bundle
 bundle exec rspec
 ```
 
-### New Requirement: Search by publisher place
+### New Requirement: Cover Subjects
 
-> As a musicologist, I am interested in finding sheet music published in Vienna. I would like a search facet that allows me to narrow searches by the location of the publisher.
+> As a researcher, I need to find sheet music works for a project investigating their cover images. I want to be able to facet materials by the subjects depicted on their cover.
+
+
 
 
 
