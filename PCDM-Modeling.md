@@ -11,9 +11,9 @@ bundle
 bundle exec rspec
 ```
 
-### New Requirement: Search by composer lifetime
+### New Requirement: Search by publisher place
 
-> As a musicologist, I am interested in finding sheet music according to active period of the composer. I would like a search facet that allows me to find works by composer lifespan.
+> As a musicologist, I am interested in finding sheet music published in Vienna. I would like a search facet that allows me to narrow searches by the location of the publisher.
 
 
 
