@@ -80,7 +80,7 @@ Sign out. Create a new user.  With that new user, create a new *public* Musical 
 
 ### Examine the work
 Login as another user and see that it's not visible.
-Login as reviewer and see that it's visible.
+Login as reviewer and go to the "Review Submissions tab" and see that it's visible.
 Approve it.
 Login as another user and see it's now visible.
 
