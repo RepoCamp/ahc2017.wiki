@@ -26,7 +26,7 @@ bundle exec rspec
 
 ### Group Exercise: Make the feature test pass
 
-Pre-written tests for this exercise are in `[day1/pcdm/step1-tests](https://github.com/RepoCamp/ahc/tree/day1/pcdm/step1-tests)`
+Pre-written tests for this exercise are in [`day1/pcdm/step1-tests`](https://github.com/RepoCamp/ahc/tree/day1/pcdm/step1-tests)
 
 ### What We Learn About Covers
 
