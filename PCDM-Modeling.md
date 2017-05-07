@@ -17,7 +17,7 @@ The product owner has prioritized the following story from the backlog:
 
 > As a researcher, I need to find sheet music works for a project investigating their cover images. I want to be able to facet materials by the subjects depicted on their cover.
 
-Early in the next sprint, we write a feature test and come up with a demo implementation that we think minimally addresses the requirements.
+In the next sprint, we write a feature test and come up with a demo implementation that we think minimally addresses the requirements.
 
 ```sh
 git checkout day1/pcdm/step1-feature_test
@@ -30,11 +30,17 @@ Pre-written tests for this exercise are in [`day1/pcdm/step1-tests`](https://git
 
 ### What We Learn About Covers
 
+This new feature is a huge success but introducing it, far from satisfying the user base, has made the collections usable to a new community of researchers interested in sheet music covers. A range of new use cases has emerged.
+
+To start, covers need:
+
+1. Creator
+1. Description
+1. Subject
+
+The collection maintainers are also starting to anticipate the need for higher quality scans of cover pages. They would like us to support covers as first class works. We realize this puts us firmly in modeling space.
+
 ## PCDM
-
-
-
-
 
 
 
