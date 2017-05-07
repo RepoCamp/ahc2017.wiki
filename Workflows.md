@@ -97,6 +97,7 @@ curl https://raw.githubusercontent.com/pulibrary/plum/master/config/workflows/bo
    -o config/workflows/books_workflow.json
 bin/rails hyrax:workflow:load
 ```
+That doesn't work because the notification classes are missing. Take them out and try again.
 
 ## Create a new admin set using that WF.
 
@@ -118,8 +119,17 @@ scope_processing_workflow_roles_for_user_and_entity(user:, entity:)
 
 ## Querying in solr
 
-## WorkflowActionForm
+## Custom notifications
 
+
+## Custom actions
+
+## WorkflowActionForm
+```ruby
+        Workflow::WorkflowActionService.run(subject: subject,
+                                            action: sipity_workflow_action,
+                                            comment: comment)
+```
 https://github.com/projecthydra-labs/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/forms/hyrax/forms/workflow_action_form.rb
 
 ### Future enhancements:
