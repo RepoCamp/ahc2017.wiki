@@ -91,7 +91,7 @@ cp `bundle show hyrax`/app/views/hyrax/base/_representative_media.html.erb app/v
 `app/views/hyrax/base/_representative_media.html.erb`
 
 ```erb
-<% if presenter.representative_presenter.image? %>
+<% if presenter.representative_presenter && presenter.representative_presenter.image? %>
   <% original_file_id = FileSet.find(presenter.representative_id).original_file.id %>
   <%= original_file_id %>
 <% elsif presenter.representative_id.present? && presenter.representative_presenter.present? %>
