@@ -67,7 +67,7 @@ Approve it.
 Login as another user and see it's now visible.
 
 
-## YAML files are templates for workflows
+## JSON files are templates for workflows
 
 We need to have each admin set have it’s own workflows (even if they’re made from the same template) because we might need to give a different set of agents access per admin set.
 
