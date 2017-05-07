@@ -11,7 +11,7 @@ git checkout day3/workflow-start
 
 ### Permission templates
 
-* What form values are allowed for embargoes
+* What form values are allowed for visibility/embargo
 * A "template" of user permissions to copy onto new members
 
 ### Workflow as a directed graph
@@ -40,6 +40,7 @@ https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workfl
 * Sipity::Entity
 
 ### The relationships
+
 * Workflow Responsibility and Entity Specific Responsibility
 
 
@@ -70,8 +71,15 @@ rails server
 
 Set up a new admin set and make it mediated_deposit. Grant deposit access to the registered group.
 
-Create a new Musical Work. Flip to the relationships tab.  See how sharing goes away.  Make a deposit in the mediated group.
-Login as another user and see that it's not visibile.
+### Set up a workflow role
+Select you admin user and the approving role under the name of the admin set you just created.
+
+### Deposit a work into the new admin set
+
+Sign out. Create a new user.  With that new user, create a new *public* Musical Work. Flip to the relationships tab.  See how sharing goes away.  Make a deposit in the mediated group.
+
+### Examine the work
+Login as another user and see that it's not visible.
 Login as reviewer and see that it's visible.
 Approve it.
 Login as another user and see it's now visible.
