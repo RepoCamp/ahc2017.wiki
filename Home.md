@@ -2,6 +2,7 @@ Welcome to the ahc wiki!
 
 Day 1
 
+1. [[Hyrax Introduction]]
 1. [[Creating a musical work]]
 1. [[PCDM Modeling]]
 
