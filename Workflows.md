@@ -4,6 +4,10 @@
 git checkout day3/workflow-start
 ```
 
+### Workflow as a directed graph
+
+
+### A directed graph described in JSON
 ```
 $ ls config/workflows/
 default_workflow.json		mediated_deposit_workflow.json
@@ -15,6 +19,18 @@ Open `config/workflows/mediated_deposit_workflow.json`
 ### The schema
 
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/workflow_schema.rb
+
+### The models
+* Sipity::Workflow
+* Sipity::WorkflowAction
+* Sipity::WorkflowState
+* Sipity::Role
+* Sipity::Notification
+* Sipity::Method
+* Sipity::Entity
+
+### The relationships
+* Workflow Responsibility and Entity Specific Responsibility
 
 
 ### Admin access
@@ -42,9 +58,9 @@ rails server
 
 ### Create a new admin set
 
-Set up a new admin set and make it mediated_depost. Grant deposit access to the registered group.
+Set up a new admin set and make it mediated_deposit. Grant deposit access to the registered group.
 
-Create a new generic_work. Flip to the relationships tab.  See how sharing goes away.  Make a deposit in the mediated group.
+Create a new Musical Work. Flip to the relationships tab.  See how sharing goes away.  Make a deposit in the mediated group.
 Login as another user and see that it's not visibile.
 Login as reviewer and see that it's visible.
 Approve it.
@@ -67,6 +83,25 @@ bin/rails hyrax:workflow:load
 
 try it out.
 
+
+## 8 Query methods
+https://github.com/projecthydra-labs/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/services/hyrax/workflow/permission_query.rb
+```
+scope_permitted_workflow_actions_available_for_current_state(user:, entity:)
+scope_agents_associated_with_entity_and_role(entity:, role:)
+scope_roles_associated_with_the_given_entity(entity:)
+authorized_for_processing?(user:, entity:, action:)
+scope_processing_agents_for(user:)
+scope_entities_for_the_user(user:)
+scope_users_for_entity_and_roles(entity:, roles:)
+scope_processing_workflow_roles_for_user_and_entity(user:, entity:)
+```
+
+## Querying in solr
+
+## WorkflowActionForm
+
+https://github.com/projecthydra-labs/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/forms/hyrax/forms/workflow_action_form.rb
 
 ### Future enhancements:
 * Restrict worktype - workflow mapping.
