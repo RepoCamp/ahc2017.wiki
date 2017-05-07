@@ -126,7 +126,9 @@ https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workfl
 ## Custom notifications
 
 
-## Custom actions
+## Custom methods
+
+https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/action_taken_service.rb#L45-L47
 
 ## WorkflowActionForm
 ```ruby
