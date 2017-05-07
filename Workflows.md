@@ -93,7 +93,7 @@ We need to have each admin set have it’s own workflows (even if they’re made
 ## Create a new workflow.
 
 ```
-curl https://github.com/pulibrary/plum/blob/master/config/workflows/books_workflow.json \
+curl https://raw.githubusercontent.com/pulibrary/plum/master/config/workflows/books_workflow.json \
    -o config/workflows/books_workflow.json
 bin/rails hyrax:workflow:load
 ```
