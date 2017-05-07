@@ -3,6 +3,16 @@
 ```
 git checkout day3/workflow-start
 ```
+### Admin sets
+* Introduced in Sufia 7.3
+* AdminSets in the repository
+* Each work must belong to exactly 1 admin set
+* "default" admin set
+
+### Permission templates
+
+* What form values are allowed for embargoes
+* A "template" of user permissions to copy onto new members
 
 ### Workflow as a directed graph
 
