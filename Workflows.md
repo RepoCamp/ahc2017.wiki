@@ -1,4 +1,4 @@
-
+9:45 - 11:00, Break, 11:15 - 12:30
 
 ```
 git checkout day3/workflow-start
