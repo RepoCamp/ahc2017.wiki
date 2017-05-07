@@ -117,7 +117,11 @@ scope_users_for_entity_and_roles(entity:, roles:)
 scope_processing_workflow_roles_for_user_and_entity(user:, entity:)
 ```
 
-## Querying in solr
+## Workflows in solr
+Indexing
+https://github.com/projecthydra-labs/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/indexers/hyrax/indexes_workflow.rb#L20-L26
+Querying
+https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/status_list_service.rb#L37-L47
 
 ## Custom notifications
 
