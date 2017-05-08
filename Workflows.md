@@ -48,6 +48,7 @@ bin/rails hyrax:default_admin_set:create
 * `Sipity::Notification`
 * `Sipity::Method`
 * `Sipity::Entity`
+* `Sipity::Agent`
 
 ### The relationships
 
