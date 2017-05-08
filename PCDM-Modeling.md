@@ -88,9 +88,9 @@ obj1.save
 Hydra::PCDM projects PCDM onto LDP:
 
 ```ruby
-col.resource.dump :ttl
-obj1.resource.dump :ttl
-file.metadata.dump :ttl
+puts col.resource.dump  :ttl
+puts obj1.resource.dump :ttl
+puts file.metadata.dump :ttl
 ```
 
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
