@@ -50,4 +50,14 @@ The collection maintainers are also starting to anticipate the need for higher q
 
 ### [Hydra::PCDM](https://github.com/projecthydra/hydra-pcdm)
 
+```sh
+bundle exec rake hydra:server
+bundle exec rails c
+```
+
+```ruby
+obj = Hydra::PCDM::Object.create
+col = Hydra::PCDM::Collection.create
+```
+
 
