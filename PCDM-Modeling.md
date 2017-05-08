@@ -42,10 +42,8 @@ The collection maintainers are also starting to anticipate the need for higher q
 
 ## [PCDM](https://github.com/duraspace/pcdm/wiki)
 
-### Hydra::PCDM
+### [Hydra::PCDM](https://github.com/projecthydra/hydra-pcdm)
 
+### [LDP](https://www.w3.org/TR/ldp/)
 
-
-
-
-
+#### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
