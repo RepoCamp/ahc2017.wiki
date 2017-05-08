@@ -59,6 +59,8 @@ A few notable ancestors:
  * Hydra::PCDM::ObjectBehavior
  * Hydra::Works::WorkBehavior
 
+### The Hydra Works Domain Model
+
 
 ### [LDP](https://www.w3.org/TR/ldp/)
 
