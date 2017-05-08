@@ -32,6 +32,14 @@ Open `config/workflows/mediated_deposit_workflow.json`
 
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/workflow_schema.rb
 
+### Loading workflows
+
+```
+solr_wrapper
+fcrepo_wrapper
+bin/rails hyrax:default_admin_set:create
+```
+
 ### The models
 * `Sipity::Workflow`
 * `Sipity::WorkflowAction`
@@ -57,15 +65,10 @@ development:
     - jcoyne85@stanford.edu
 
 ```
-The Rails server must be restarted after this change.
 
-### Loading workflows
+### Re/start the rails server after changing the role_map.yml
 
 ```
-solr_wrapper
-fcrepo_wrapper
-bin/rails hyrax:default_admin_set:create
-
 rails server
 ```
 
