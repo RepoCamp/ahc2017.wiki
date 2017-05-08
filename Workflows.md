@@ -123,12 +123,15 @@ https://github.com/projecthydra-labs/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd
 Querying
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/status_list_service.rb#L37-L47
 
-## Custom notifications
-
 
 ## Custom methods
 
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/action_taken_service.rb#L45-L47
+
+
+## Custom notifications
+
+https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/notification_service.rb#L42-L45
 
 ## WorkflowActionForm
 ```ruby
