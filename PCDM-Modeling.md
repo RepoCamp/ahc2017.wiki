@@ -82,7 +82,7 @@ obj1.save
 
 ### [LDP](https://www.w3.org/TR/ldp/)
 
-![LDP Model](https://www.w3.org/TR/ldp/images/ldpr2.png)
+![LDP Model](https://www.w3.org/TR/ldp/images/ldpc-hierarchy.png)
 
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
 
