@@ -93,6 +93,12 @@ puts obj1.resource.dump :ttl
 puts file.metadata.dump :ttl
 ```
 
+What about `MusicalWork`?
+
+```ruby
+work = MusicalWork.create(title: ['Home on the Range'])
+```
+
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
 
 
