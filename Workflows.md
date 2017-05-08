@@ -172,13 +172,3 @@ The product owner has requested that the final approver be notified after metada
 ### Bugs:
 * Depositor can't edit when something is sent back.
   
-### Let's look at the data model.
-
-* Workflow
-* WorkflowProxy (proxy for a work)
-* State
-* Action
-* Responsibility
-* Agent (proxy for a user/group)
-  
-
