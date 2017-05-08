@@ -10,6 +10,13 @@ If you've checked out the day1/start branch, this has already been done.
 
   * spec test for work
 
+### Hints and Tips
+```
+git reset --hard day1/step1/begin
+bundle exec rake hydra:test_server
+bundle exec rspec
+```
+
 /day1/step1/complete
 
   * new properties for genre, composer, and composition date.
