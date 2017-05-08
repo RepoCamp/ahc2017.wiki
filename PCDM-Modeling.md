@@ -50,6 +50,16 @@ The collection maintainers are also starting to anticipate the need for higher q
 MusicalWork.ancestors
 ```
 
+A few notable ancestors:
+
+ * Hyrax::BasicMetadata
+ * Hyrax::WorkBehavior
+ * Hyrax::Works::Metadata
+ * Hydra::PCDM::PcdmBehavior
+ * Hydra::PCDM::ObjectBehavior
+ * Hydra::Works::WorkBehavior
+
+
 ### [LDP](https://www.w3.org/TR/ldp/)
 
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
