@@ -40,8 +40,9 @@ To start, covers need:
 
 The collection maintainers are also starting to anticipate the need for higher quality scans of cover pages. They would like us to support covers as first class works. We realize this puts us firmly in modeling space.
 
-## PCDM
+## [PCDM](https://github.com/duraspace/pcdm/wiki)
 
+### Hydra::PCDM
 
 
 
