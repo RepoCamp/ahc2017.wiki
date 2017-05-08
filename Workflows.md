@@ -95,16 +95,17 @@ bin/rails hyrax:workflow:load
 
 ### Custom methods
 
-`Hyrax::Workflow::ActivateObject`
-`Hyrax::Workflow::DeactivateObject`
-`Hyrax::Workflow::GrantEditToDepositor`
-`Hyrax::Workflow::GrantReadToDepositor`
+* `Hyrax::Workflow::ActivateObject`
+* `Hyrax::Workflow::DeactivateObject`
+* `Hyrax::Workflow::GrantEditToDepositor`
+* `Hyrax::Workflow::GrantReadToDepositor`
 
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/action_taken_service.rb#L45-L47
 
 
 ### Custom notifications
-
+* `Hyrax::Workflow::PendingReviewNotification`
+* `Hyrax::Workflow::ChangesRequiredNotification`
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/notification_service.rb#L42-L45
 
 
