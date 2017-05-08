@@ -89,19 +89,35 @@ Login as another user and see it's now visible.
 
 We need to have each admin set have it’s own workflows (even if they’re made from the same template) because we might need to give a different set of agents access per admin set.
 
-
-## Create a new workflow.
-
 ```
-curl https://raw.githubusercontent.com/pulibrary/plum/master/config/workflows/books_workflow.json \
-   -o config/workflows/books_workflow.json
 bin/rails hyrax:workflow:load
 ```
-That doesn't work because the notification classes are missing. Take them out and try again.
 
-## Create a new admin set using that WF.
+### Custom methods
 
-try it out.
+`Hyrax::Workflow::ActivateObject`
+`Hyrax::Workflow::DeactivateObject`
+`Hyrax::Workflow::GrantEditToDepositor`
+`Hyrax::Workflow::GrantReadToDepositor`
+
+https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/action_taken_service.rb#L45-L47
+
+
+### Custom notifications
+
+https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/notification_service.rb#L42-L45
+
+
+
+## Exercise: Create a new workflow.
+
+Your institution is going to begin ingesting manuscripts into the repo.  The product owner has requested a multi step workflow:
+
+* Deposit
+* Metadata Review
+* Final Review
+
+The object should not be visible to the public until final review is complete.
 
 
 ## 8 Query methods
@@ -118,28 +134,31 @@ scope_processing_workflow_roles_for_user_and_entity(user:, entity:)
 ```
 
 ## Workflows in solr
+Suppressed flag.
+
 Indexing
 https://github.com/projecthydra-labs/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/indexers/hyrax/indexes_workflow.rb#L20-L26
+
 Querying
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/status_list_service.rb#L37-L47
 
 
-## Custom methods
-
-https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/action_taken_service.rb#L45-L47
-
-
-## Custom notifications
-
-https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/notification_service.rb#L42-L45
-
-## WorkflowActionForm
+### WorkflowActionForm
 ```ruby
-        Workflow::WorkflowActionService.run(subject: subject,
-                                            action: sipity_workflow_action,
-                                            comment: comment)
+Workflow::WorkflowActionService.run(subject: subject,
+                                    action: sipity_workflow_action,
+                                    comment: comment)
 ```
 https://github.com/projecthydra-labs/hyrax/blob/1e504c200fd9c39120f514ac33cd42cd843de9fa/app/forms/hyrax/forms/workflow_action_form.rb
+
+### Exercise: Add an action
+
+The product owner has requested that "final approval" should be logged.
+
+
+### Exercise: Add a notification 
+
+The product owner has requested that the final approver be notified after metadata approval.
 
 ### Future enhancements:
 * Restrict worktype - workflow mapping.
