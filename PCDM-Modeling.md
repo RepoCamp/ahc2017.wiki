@@ -97,6 +97,12 @@ What about `MusicalWork`?
 
 ```ruby
 work = MusicalWork.create(title: ['Home on the Range'])
+
+work.resource # => #<MusicalWork::GeneratedResourceSchema:0x2af6...>
+
+puts work.resource.dump :ttl
+
+work.resource.class.ancestors
 ```
 
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
