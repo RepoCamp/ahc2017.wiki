@@ -32,6 +32,7 @@ Hydrangea
 ### 2016
 
 * Sufia and CC are the front-running applications
+* Looked like [this](https://wiki.duraspace.org/pages/viewpage.action?pageId=69011689&preview=/69011689/78155855/gobstopper.png)
 * A merger is proposed
 * Somebody gets an IMLS grant, and a box
 
