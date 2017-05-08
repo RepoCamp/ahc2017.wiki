@@ -44,6 +44,12 @@ The collection maintainers are also starting to anticipate the need for higher q
 
 ![PCDM Model](https://raw.githubusercontent.com/wiki/duraspace/pcdm/images/coll-object-file.png)
 
+### What is a `Work`?
+
+```ruby
+MusicalWork.ancestors
+```
+
 ### [LDP](https://www.w3.org/TR/ldp/)
 
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
