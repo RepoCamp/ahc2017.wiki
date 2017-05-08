@@ -59,13 +59,6 @@ A few notable ancestors:
  * Hydra::PCDM::ObjectBehavior
  * Hydra::Works::WorkBehavior
 
-### The Hydra Works Domain Model
-
-
-### [LDP](https://www.w3.org/TR/ldp/)
-
-#### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
-
 ### [Hydra::PCDM](https://github.com/projecthydra/hydra-pcdm)
 
 ```sh
@@ -74,8 +67,21 @@ bundle exec rails c
 ```
 
 ```ruby
-obj = Hydra::PCDM::Object.create
 col = Hydra::PCDM::Collection.create
+obj1, obj2 = [Hydra::PCDM::Object.create, Hydra::PCDM::Object.create]
+
+col.members = [obj1, obj2]
+
+file = Hydra::PCDM::File.new
+file.content = StringIO.new('moomin')
+file.save
+
+obj1.files = [file]
+obj1.save
 ```
+
+### [LDP](https://www.w3.org/TR/ldp/)
+
+#### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
 
 
