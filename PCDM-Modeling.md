@@ -42,6 +42,8 @@ The collection maintainers are also starting to anticipate the need for higher q
 
 ## [PCDM](https://github.com/duraspace/pcdm/wiki)
 
+![PCDM Model](https://raw.githubusercontent.com/wiki/duraspace/pcdm/images/coll-object-file.png)
+
 ### [LDP](https://www.w3.org/TR/ldp/)
 
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
