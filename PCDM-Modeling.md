@@ -74,6 +74,7 @@ col.members = [obj1, obj2]
 
 file = Hydra::PCDM::File.new
 file.content = StringIO.new('moomin')
+file.file_name = 'moomin.txt'
 file.save
 
 obj1.files = [file]
@@ -83,6 +84,14 @@ obj1.save
 ### [LDP](https://www.w3.org/TR/ldp/)
 
 ![LDP Model](https://www.w3.org/TR/ldp/images/ldpc-hierarchy.png)
+
+Hydra::PCDM projects PCDM onto LDP:
+
+```ruby
+col.resource.dump :ttl
+obj1.resource.dump :ttl
+file.metadata.dump :ttl
+```
 
 #### [LDP Ruby Gem](https://github.com/projecthydra/ldp)
 
