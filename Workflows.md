@@ -5,7 +5,7 @@ git checkout day3/workflow-start
 ```
 ### Admin sets
 * Introduced in Sufia 7.3
-* AdminSets in the repository
+* AdminSets are persisted in the repository
 * Each work must belong to exactly 1 admin set
 * "default" admin set
 
@@ -13,6 +13,8 @@ git checkout day3/workflow-start
 
 * What form values are allowed for visibility/embargo
 * A "template" of user permissions to copy onto new members
+* PermissionTemplates are persisted in the database
+
 
 ### Workflow as a directed graph
 
@@ -26,18 +28,18 @@ default_workflow.json		mediated_deposit_workflow.json
 Open `config/workflows/default_workflow.json`
 Open `config/workflows/mediated_deposit_workflow.json`
 
-### The schema
+### The JSON template schema
 
 https://github.com/projecthydra-labs/hyrax/blob/master/app/services/hyrax/workflow/workflow_schema.rb
 
 ### The models
-* Sipity::Workflow
-* Sipity::WorkflowAction
-* Sipity::WorkflowState
-* Sipity::Role
-* Sipity::Notification
-* Sipity::Method
-* Sipity::Entity
+* `Sipity::Workflow`
+* `Sipity::WorkflowAction`
+* `Sipity::WorkflowState`
+* `Sipity::Role`
+* `Sipity::Notification`
+* `Sipity::Method`
+* `Sipity::Entity`
 
 ### The relationships
 
