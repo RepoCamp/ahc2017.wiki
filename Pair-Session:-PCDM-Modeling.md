@@ -7,7 +7,8 @@
     1. [Currently (4.7.2)](https://wiki.duraspace.org/display/FEDORA471/Versioning)
     1. [Memento (API Spec)](https://fcrepo.github.io/fcrepo-specification/#versioned-resources-ldprv)
 1. Ruby RDF
-    1. 
+    1. [Object Model](https://github.com/ruby-rdf/rdf#rdf-object-model)
+    1. [RubyDoc](http://www.rubydoc.info/github/ruby-rdf/rdf)
 
 ### Setup
 
