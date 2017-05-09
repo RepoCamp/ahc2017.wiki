@@ -9,7 +9,6 @@ Day 1
 Day 2
 
 1. [[Pair Session: PCDM Modeling]]
-1. [[In the Weeds: Order in PCDM]]
 1. [[IIIF]]
 
 Day 3
