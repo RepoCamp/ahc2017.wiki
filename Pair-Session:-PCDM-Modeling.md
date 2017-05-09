@@ -18,6 +18,23 @@ bundle exec rspec
 
 ### Step 1: Create a New Work Type for Cover
 
+Hint: 
+
 ```sh
 bundle exec rails generate hyrax:work MusicalWork/Cover
 ```
+
+What do you need to test?
+
+### Step 2: Add Fields
+
+  * Creator
+  * Subject
+  * Description
+
+### Step 3: Make a Presenter & Wire it Up
+
+Hint:
+
+  * https://github.com/RepoCamp/ahc/commit/3c1e3db2ab6631de12d94d7b5e1474735bb01bd2
+  * https://github.com/RepoCamp/ahc/commit/3c1e3db2ab6631de12d94d7b5e1474735bb01bd2
