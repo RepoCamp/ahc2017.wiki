@@ -1,5 +1,7 @@
 Jobs, jobs, jobs, jobs! Who wants a job?
 
+![](https://i.imgflip.com/1orm8m.jpg)
+
 ## ActiveJob
 
 Based on an existing framework in Rails
