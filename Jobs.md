@@ -125,7 +125,9 @@ Restart resque-pool and Rails. Create a new work and watch the queue in resque w
 
 ## Backends
 
-ActiveJob supports different backends so you can choose accordingly. In Rails 4, the default is `inline` but in Rails 5 it is now `async` which mimics a production environment. However, as of this writing there is still a problem with reporting errors, see https://github.com/rails/rails/issues/26848
+ActiveJob supports different backends so you can choose accordingly. In Rails 4, the default is `inline` but in Rails 5 it is now `async` which mimics a production environment. You can read more about it [here](http://blog.bigbinary.com/2016/03/29/rails-5-changed-default-active-job-adapter-to-async.html)
+
+However, as of this writing there is still a problem with reporting errors, see https://github.com/rails/rails/issues/26848
 
 TL;DR Use Rails 5. In development mode, use `async` but know that errors will not be surfaced!
 
