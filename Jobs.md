@@ -96,6 +96,28 @@ I want a new characterize job.... but first, we must test.
 
 Write a test: https://github.com/awead/hydra-rspec-templates/blob/master/spec/jobs/sample_job_spec.rb
 
+Write a job:
+
+    touch app/jobs/characterize_job_spec.rb
+
+You're overriding https://github.com/projecthydra-labs/hyrax/blob/master/app/jobs/characterize_job.rb
+
+``` ruby
+class CharacterizeJob < ActiveJob::Base
+  queue_as Hyrax.config.ingest_queue_name
+
+  # @param [FileSet] file_set
+  # @param [String] file_id identifier for a Hydra::PCDM::File
+  # @param [String, NilClass] filepath the cached file within the Hyrax.config.working_path
+  # @return my resignation
+  def perform(file_set, file_id, filepath = nil)
+    raise StandardError, "I quit."
+  end
+end
+```
+
+Restart resque-pool and Rails. Create a new work and watch the queue in resque web.
+
 ## Backends
 
 ActiveJob supports different backends so you can choose accordingly. In Rails 4, the default is `inline` but in Rails 5 it is now `async` which mimics a production environment. However, as of this writing there is still a problem with reporting errors, see https://github.com/rails/rails/issues/26848
