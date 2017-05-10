@@ -87,6 +87,7 @@ How do we override jobs? When creating a new work, Hyrax actors kick off some jo
 
 1. https://github.com/projecthydra-labs/hyrax/blob/master/app/actors/hyrax/actors/create_with_files_actor.rb#L42
 1. https://github.com/projecthydra-labs/hyrax/blob/master/app/jobs/attach_files_to_work_job.rb
+1. https://github.com/projecthydra-labs/hyrax/blob/master/app/actors/hyrax/actors/file_set_actor.rb#L36
 1. https://github.com/projecthydra-labs/hyrax/blob/master/app/actors/hyrax/actors/file_actor.rb#L30
 1. https://github.com/projecthydra-labs/hyrax/blob/master/app/jobs/ingest_file_job.rb
 1. https://github.com/projecthydra-labs/hyrax/blob/master/app/jobs/characterize_job.rb
