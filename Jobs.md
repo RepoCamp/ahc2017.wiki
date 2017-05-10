@@ -12,7 +12,7 @@ Classes that do one thing: `perform`
 class GoodJob < ActiveJob::Base
 
   def perform
-    [do your job]
+    # do your job
   end
 
 end
