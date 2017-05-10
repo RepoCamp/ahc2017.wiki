@@ -43,18 +43,20 @@ We need to start with a blank slate. Make sure your Rails server is stopped.
 
 In a new terminal from the your ahc root:
 
-    bundle exec resque-pool -E development
-
-And leave it open. Meanwhile... in another terminal window far, far away:
-
-    redis-cli
+ redis-cli
 
 Then:
 
     > keys *
     (empty list or set)
 
-Leave this terminal window open and go restart your rails application. Once that's done, open two browser tabs:
+And leave it open. Meanwhile... in another terminal window far, far away:
+
+    bundle exec resque-pool -E development
+
+Now, go back to your redis-cli terminal and list the keys again. Resque has created the queues in Redis.
+
+Restart your rails application. Once that's done, open two browser tabs:
 
 * http://localhost:3000/
 * http://localhost:3000/resque_web
